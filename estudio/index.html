@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contesa Estudio · Grabas. Estudio hace el resto.</title>
 <meta name="description" content="Estudio recorta tus grabaciones a lo mejor, saca los shorts, pone subtítulos y voz, y deja listo lo que vas a subir. En tu PC, con tu marca. Prueba 7 días gratis.">
-<meta name="theme-color" content="#0c0a09">
+<meta name="theme-color" content="#07080a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Contesa Estudio · Grabas. Estudio hace el resto.">
 <meta property="og:description" content="De horas de grabación a videos y shorts listos para tus redes. Prueba 7 días gratis en Windows.">
 <meta property="og:image" content="https://contesa.com.co/estudio/medios/p-largo-lomejor.jpg">
 <meta property="og:url" content="https://contesa.com.co/estudio/">
 <link rel="canonical" href="https://contesa.com.co/estudio/">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7.5' fill='%23ee5d3b'/%3E%3Cpath d='M21.6 11.1A6.6 6.6 0 1 0 21.6 20.9' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3Ccircle cx='16.2' cy='16' r='2' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='23' fill='%230b0b0c'/%3E%3Cpath d='M74 31 A27 27 0 1 0 74 69' fill='none' stroke='%23f4f4f5' stroke-width='12' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='50' r='8.5' fill='%23ffb347'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=Anton&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Anton&display=swap">
 <style>
 :root {
   --bg: #0c0a09; --bg-2: #14110f; --bg-3: #1c1714; --bg-4: #241e1a;
@@ -198,6 +198,19 @@ input[type=range]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 
 .ventana .barra-v i { width: 11px; height: 11px; border-radius: 50%; background: #3a322d; }
 .ventana img { width: 100%; height: auto; display: block; transition: opacity .5s; }
 .halo { position: absolute; inset: auto 10% -40px; height: 120px; background: var(--glow); filter: blur(80px); z-index: -1; }
+.tipos { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: start; }
+.tipos-g { display: flex; flex-direction: column; gap: 18px; }
+.tipos-g h3 { margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text-3); }
+.tipos-g .chips .chip { height: 34px; font-size: 13.5px; cursor: default; }
+.tipos-g .chips .chip:hover { color: var(--text-2); border-color: var(--line-2); }
+.tipos-g p { margin: 0; color: var(--text-2); font-size: 14.5px; line-height: 1.55; }
+.formulas { margin-top: 22px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.formulas .tarj { padding: 18px 18px 16px; }
+.formulas b { display: block; font-size: 15.5px; margin-bottom: 4px; }
+.formulas span { color: var(--text-2); font-size: 13.5px; line-height: 1.45; display: block; }
+.formulas small { display: block; margin-top: 10px; color: var(--text-3); font-size: 12px; }
+@media (max-width: 960px) { .tipos { grid-template-columns: 1fr; } .formulas { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 520px) { .formulas { grid-template-columns: 1fr; } }
 .pie-app { text-align: center; color: var(--text-3); font-size: 13.5px; margin-top: 18px; }
 
 /* Publicar */
@@ -470,14 +483,66 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
 .btn.pronto:hover { transform: none; }
 .avisame { margin-top: 12px; font-size: 13.5px; color: var(--text-2); }
 .avisame a { color: var(--accent-2); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── Marca Contesa Estudio (2026-12): negro del ícono, punto ámbar, Bricolage de Contesa ── */
+@font-face { font-family: 'Bricolage'; src: url('medios/bricolage.woff2') format('woff2'); font-weight: 200 800; font-display: swap; }
+:root {
+  --bg: #07080a; --bg-2: #101115; --bg-3: #16171c; --bg-4: #22242b;
+  --line: rgba(245,245,247,.08); --line-2: rgba(245,245,247,.15);
+  --text: #f5f5f7; --text-2: #a9adb5; --text-3: #8e929b;
+  --accent: #ffb547; --accent-btn: #ffb547; --accent-2: #ffc46e; --accent-soft: rgba(255,181,71,.12); --glow: rgba(255,181,71,.28);
+  --ok: #5ad19a; --amb: #ffb547;
+  --serif: 'Bricolage', 'Inter', system-ui, sans-serif;
+}
+.hero h1, .tit, .cifra b, .resultado b, .frase, .ab-tit b, .gran, .antes-pie, .sol h3, .h em, .razon b, .final .tit { font-family: var(--serif); font-weight: 700; letter-spacing: -.035em; }
+.hero h1 { font-size: clamp(48px, 6.8vw, 92px); line-height: .98; }
+.tit { line-height: 1.02; }
+.hero h1 em, .tit em { font-style: normal; background: none; -webkit-background-clip: initial; background-clip: initial; color: var(--accent); }
+.frase { font-weight: 600; letter-spacing: -.02em; }
+
+nav { background: rgba(7,8,10,.74); }
+.iso { width: 30px; height: 30px; border-radius: 8px; background: #000; box-shadow: inset 0 0 0 1px rgba(245,245,247,.14); }
+.beta { border-color: rgba(255,181,71,.4); }
+.btn.pri, .saltar { color: #07080a; }
+.btn.pri { background: linear-gradient(180deg, #ffc46e, #ffb547); box-shadow: 0 10px 30px -10px rgba(255,181,71,.5); }
+.btn.pri:hover { box-shadow: 0 16px 40px -10px rgba(255,181,71,.55); }
+.play { background: linear-gradient(180deg, #ffc46e, #ffb547); } .play svg { fill: #07080a; }
+.plan.hi::after, .ab .lado em { color: #07080a; }
+
+.hero::before { background:
+  radial-gradient(800px 600px at 8% 16%, rgba(255,181,71,.1), transparent 70%),
+  linear-gradient(90deg, rgba(7,8,10,.95) 0%, rgba(7,8,10,.8) 42%, rgba(7,8,10,.4) 100%),
+  linear-gradient(180deg, rgba(7,8,10,.4) 0%, rgba(7,8,10,0) 35%, var(--bg) 100%); }
+.tel { background: linear-gradient(160deg, #2a2c33, #0b0c0f); }
+
+.curva .tramo { background: rgba(255,181,71,.14); border-color: rgba(255,181,71,.5); }
+.onda i.on { background: rgba(255,181,71,.8); }
+.h:hover { border-color: rgba(255,181,71,.45); }
+.paso .num { -webkit-text-stroke: 1.2px rgba(255,181,71,.45); font-family: var(--serif); font-weight: 700; }
+.nodo.centro-n .n { background: #000; box-shadow: inset 0 0 0 1px rgba(245,245,247,.14), 0 20px 60px -12px rgba(255,181,71,.35); }
+.mapa .lin { stroke: rgba(245,245,247,.13); }
+.tienda { background: radial-gradient(80% 140% at 100% 0%, rgba(255,181,71,.13), transparent 60%), var(--bg-2); }
+.calc .der { background: radial-gradient(90% 120% at 100% 0%, rgba(255,181,71,.1), transparent 60%); }
+.plan.hi { background: linear-gradient(180deg, rgba(255,181,71,.08), var(--bg-2) 45%); }
+.tabla th.yo, .tabla td.yo { background: rgba(255,181,71,.06); }
+.ventana { background: #07080a; }
+.ventana .barra-v { background: #121318; }
+.ventana .barra-v i { background: #2a2c33; }
+.fija { background: rgba(16,17,21,.84); }
+.final { background: radial-gradient(700px 360px at 50% 100%, rgba(255,181,71,.08), transparent 70%); }
+
+.familia { display: inline-flex; align-items: center; gap: 9px; color: var(--text-3); }
+.familia b { color: var(--text-2); font-weight: 600; }
+.familia:hover b { color: var(--text); }
+.c-mark { width: 22px; height: 22px; border-radius: 6px; background: linear-gradient(180deg, #f6896d, #e24c2c); display: grid; place-items: center; flex: none; }
 </style>
 </head>
 <body>
 
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <nav><div class="w">
-  <a class="marca" href="#contenido" aria-label="Contesa Estudio, ir al inicio"><span class="iso"><i></i></span>Contesa Estudio <span class="beta">BETA</span></a>
-  <div class="links"><a href="#como">Cómo funciona</a><a href="#soluciones">Para quién</a><a href="#herramientas">Herramientas</a><a href="#conexiones">Conexiones</a><a href="#porque">Por qué Estudio</a><a href="#precios">Precios</a><a class="btn pri peq" href="#descargar">Probar gratis</a></div>
+  <a class="marca" href="#contenido" aria-label="Contesa Estudio, ir al inicio"><span class="iso"><svg viewBox="0 0 100 100" width="20" height="20" aria-hidden="true"><path d="M74 31 A27 27 0 1 0 74 69" fill="none" stroke="#f4f4f5" stroke-width="12" stroke-linecap="round"/><circle cx="50" cy="50" r="8.5" fill="#ffb347"/></svg></span>Contesa Estudio <span class="beta">BETA</span></a>
+  <div class="links"><a href="#como">Cómo funciona</a><a href="#tipos">Tipos de video</a><a href="#soluciones">Para quién</a><a href="#herramientas">Herramientas</a><a href="#conexiones">Conexiones</a><a href="#porque">Por qué Estudio</a><a href="#precios">Precios</a><a class="btn pri peq" href="#descargar">Probar gratis</a></div>
 </div></nav>
 <main id="contenido">
 
@@ -559,6 +624,24 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
 </div></section>
 
 <!-- VIDEOS LARGOS -->
+<section id="tipos"><div class="w">
+  <div class="ver centro"><div class="cap">Elige qué video</div>
+  <h2 class="tit">Dile qué video quieres.<br><em>Estudio sabe cómo se hace.</em></h2>
+  <p class="lead">Antes de crear, eliges el tipo de video y el tono. Cada tipo trae su receta: dónde va el gancho, qué se narra, cuánto dura y cómo cierra. Para el mismo material salen videos distintos.</p></div>
+  <div class="tipos">
+    <div class="ver" style="position:relative"><div class="halo"></div><div class="ventana"><img src="medios/cine-quevideo.jpg" alt="¿Qué video hacemos?: tipos de video, tono, salida y subtítulos para una partida" width="1440" height="900" loading="lazy"></div></div>
+    <div class="tipos-g ver">
+      <div><h3>De tu partida</h3><div class="chips"><span class="chip">Partida limpia</span><span class="chip">Momentos</span><span class="chip">Partida narrada</span><span class="chip">Datos del juego</span><span class="chip">Reacción</span><span class="chip">Guía</span><span class="chip">Reto</span></div></div>
+      <div><h3>De un tema</h3><div class="chips"><span class="chip">Ranking</span><span class="chip">Documental</span><span class="chip">Historias</span><span class="chip">Noticias</span></div></div>
+      <div><h3>De tu negocio</h3><div class="chips"><span class="chip">Anuncio</span><span class="chip">Promoción</span><span class="chip">Cómo se usa</span></div></div>
+      <div><h3>Con el tono que pidas</h3><div class="chips"><span class="chip">Divertido</span><span class="chip">Serio</span><span class="chip">Épico</span><span class="chip">Misterio</span><span class="chip">Cercano</span><span class="chip">Premium</span></div></div>
+      <p>Cada video cambia de gancho, música y diseño, así tu canal no se ve repetido.</p>
+    </div>
+  </div>
+  <p class="lead centro ver" style="margin:56px auto 0;text-align:center">Y con tu partida, ocho fórmulas para Shorts y videos largos:</p>
+  <div class="formulas" style="margin-top:22px"><div class="tarj ver"><b>Ranking</b><span>5 a 7 momentos con número, el 1 al final.</span><small>30–60 s</small></div><div class="tarj ver"><b>Comparativa</b><span>El primer intento arriba, el que salió bien abajo.</span><small>10–25 s</small></div><div class="tarj ver"><b>Reacción con cámara</b><span>Tu cámara arriba y el juego abajo, con tus subtítulos.</span><small>30–60 s</small></div><div class="tarj ver"><b>Largo por puntos</b><span>Una promesa con número y cada punto con su prueba.</span><small>3–8 min</small></div><div class="tarj ver"><b>Misterio</b><span>Una pregunta, pistas en orden y la respuesta al final.</span><small>3–8 min</small></div><div class="tarj ver"><b>Explicación con cámara</b><span>Consejos, con tu cámara de cerca cuando muestras el error.</span><small>3–6 min</small></div><div class="tarj ver"><b>Guía</b><span>Cómo pasar una parte, paso a paso, con el error común.</span><small>3–10 min</small></div><div class="tarj ver"><b>Historia de fondo</b><span>Otra historia narrada, con tu partida de fondo.</span><small>60–75 s por parte</small></div></div>
+</div></section>
+
 <section id="largos"><div class="w">
   <div class="ver"><div class="cap">Videos largos</div>
   <h2 class="tit">Horas de grabación.<br><em>Minutos</em> que valen la pena.</h2>
@@ -667,12 +750,12 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
 <section id="app"><div class="w">
   <div class="ver centro"><div class="cap">La app</div>
   <h2 class="tit">Automático cuando quieres.<br><em>A mano</em> cuando lo necesitas.</h2>
-  <p class="lead">Un editor completo con línea de tiempo, efectos, color, audio y clips. Lo automático hace casi todo y tú pules el resto.</p></div>
+  <p class="lead">Todo empieza en Crear y termina en el Taller: un solo editor con línea de tiempo, color, audio, voz y clips. Lo automático hace casi todo y tú pules el resto.</p></div>
   <div class="app-tabs ver" data-grupo="app">
-    <button class="chip on" data-v="medios/app-editor.jpg">Editor</button><button class="chip" data-v="medios/app-largos.jpg">Videos largos</button><button class="chip" data-v="medios/app-clips.jpg">Clips</button><button class="chip" data-v="medios/app-publicar.jpg">Publicar</button><button class="chip" data-v="medios/app-inicio.jpg">Inicio</button>
+    <button class="chip on" data-v="medios/cine-inicio.jpg">Inicio</button><button class="chip" data-v="medios/cine-crear.jpg">Crear</button><button class="chip" data-v="medios/cine-taller.jpg">Taller</button><button class="chip" data-v="medios/cine-clips.jpg">Clips</button><button class="chip" data-v="medios/cine-tema.jpg">Desde un tema</button><button class="chip" data-v="medios/cine-anuncio.jpg">Anuncio</button><button class="chip" data-v="medios/cine-publicar.jpg">Publicar</button><button class="chip" data-v="medios/cine-ia.jpg">IA que escribe</button>
   </div>
-  <div class="ver" style="position:relative"><div class="halo"></div><div class="ventana"><img id="captura" src="medios/app-editor.jpg" alt="Editor de Contesa Estudio con un clip elegido y la biblioteca de efectos" width="1920" height="1032"></div></div>
-  <p class="pie-app">También le puedes hablar: «hazme tres shorts de este video» y lo hace.</p>
+  <div class="ver" style="position:relative"><div class="halo"></div><div class="ventana"><img id="captura" src="medios/cine-inicio.jpg" alt="Inicio: sigue donde te quedaste, con los momentos de tu partida y tus proyectos" width="1440" height="900"></div></div>
+  <p class="pie-app">Y para todo lo demás, la Isla: <b>Ctrl K</b> y pide con voz o texto, «quita los silencios del minuto 8».</p>
 </div></section>
 
 <!-- HERRAMIENTAS -->
@@ -701,7 +784,7 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
   <div class="con">
     <div class="mapa ver" id="mapa">
       <svg class="lineas" viewBox="0 0 100 100" preserveAspectRatio="none"></svg>
-      <div class="nodo centro-n" style="left:50%;top:50%"><span class="n"><i></i></span>Contesa Estudio</div>
+      <div class="nodo centro-n" style="left:50%;top:50%"><span class="n"><svg viewBox="0 0 100 100" width="56" height="56" aria-hidden="true"><path d="M74 31 A27 27 0 1 0 74 69" fill="none" stroke="#f4f4f5" stroke-width="12" stroke-linecap="round"/><circle cx="50" cy="50" r="8.5" fill="#ffb347"/></svg></span>Contesa Estudio</div>
       <div class="nodo" data-n="claude" style="left:50%;top:10%"><span class="n" style="color:#d97757">Cl</span>Claude</div>
       <div class="nodo" data-n="mcp" style="left:84%;top:28%"><span class="n">MCP</span>Otras apps de IA</div>
       <div class="nodo" data-n="redes" style="left:88%;top:68%"><span class="n">4</span>Tus redes</div>
@@ -890,8 +973,8 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
     <div class="tarj">
       <h3>Contesa Estudio para Windows</h3>
       <p>Beta 0.1.0 · 243 MB</p>
-      <span class="btn pri pronto" role="button" aria-disabled="true">Descarga muy pronto</span>
-      <p class="avisame">La beta abre en los próximos días. <a href="mailto:contesa.soporte@gmail.com?subject=Av%C3%ADsenme%20cuando%20salga%20Contesa%20Estudio">Avísame cuando esté lista</a></p>
+      <a class="btn pri" href="https://aura-server-oisv.onrender.com/download/estudio" download>Descargar para Windows</a>
+      <p class="avisame">7 días gratis, sin tarjeta. ¿Dudas? <a href="mailto:contesa.soporte@gmail.com?subject=Contesa%20Estudio">Escríbenos</a></p>
       <div class="req" style="margin-top:26px">
         <div><span>Sistema</span><span style="color:var(--text)">Windows 10 u 11 de 64 bits</span></div>
         <div><span>Memoria</span><span style="color:var(--text)">16 GB (mejor 32 GB)</span></div>
@@ -937,7 +1020,7 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
 </main>
 
 <footer><div class="w">
-  <span>Contesa Estudio · de los creadores de Contesa</span>
+  <a class="familia" href="https://contesa.com.co"><span class="c-mark"><svg viewBox="0 0 100 100" width="12" height="12" aria-hidden="true"><path d="M76 25 A35 35 0 1 0 76 75" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/><circle cx="50" cy="50" r="10" fill="#fff"/></svg></span>Contesa Estudio es parte de <b>Contesa</b></a>
   <div class="l"><a href="terminos.html">Términos</a><a href="privacidad.html">Privacidad</a><a href="mailto:contesa.soporte@gmail.com">Soporte</a><a href="https://contesa.com.co">Contesa</a></div>
 </div></footer>
 
@@ -1033,7 +1116,7 @@ footer .l { display: flex; gap: 22px; flex-wrap: wrap; } footer .l a { padding: 
 
   // Capturas de la app
   const img = $('#captura')
-  const altos = { 'medios/app-editor.jpg': 'Editor de Contesa Estudio con un clip elegido y la biblioteca de efectos', 'medios/app-largos.jpg': 'Videos largos: una partida de 11 minutos recortada a 3:57, con sus shorts y el análisis', 'medios/app-clips.jpg': 'Clips de una partida, cada uno con su puntaje, listos para elegir', 'medios/app-publicar.jpg': 'Semana de publicaciones organizada para Instagram, Facebook, YouTube y TikTok', 'medios/app-inicio.jpg': 'Inicio de Contesa Estudio: caminos, proyectos recientes y plantillas' }
+  const altos = {"medios/cine-inicio.jpg":"Inicio: sigue donde te quedaste, con los momentos de tu partida y tus proyectos","medios/cine-crear.jpg":"Crear: video largo, guion, video hablado o anuncio","medios/cine-taller.jpg":"El Taller: un solo editor con momentos, visor, inspector y línea de tiempo","medios/cine-clips.jpg":"Clips: los Shorts de una partida, cada uno con su gancho y su texto","medios/cine-tema.jpg":"Video hablado: el guion por escenas, cada una con su imagen","medios/cine-anuncio.jpg":"Anuncio: el storyboard por partes antes de grabar","medios/cine-publicar.jpg":"Publicar: cada video listo para YouTube, TikTok, Instagram y Facebook","medios/cine-ia.jpg":"IA que escribe: Claude conectado, tus llaves y quién escribe cada cosa"}
   grupo('app', (v) => { img.alt = altos[v]; img.style.opacity = 0; setTimeout(() => { img.src = v; img.onload = () => img.style.opacity = 1 }, 250) })
 
   // Tu marca
